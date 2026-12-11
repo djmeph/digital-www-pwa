@@ -29,7 +29,7 @@
         "eslint.useESLintClass": true,
         "files.insertFinalNewline": true,
         "telemetry.telemetryLevel": "off",
-        "typescript.tsserver.maxTsServerMemory": 4096
+        "js/ts.tsserver.maxMemory": 4096
       }
     }
   }
